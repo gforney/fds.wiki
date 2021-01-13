@@ -23,7 +23,8 @@ Note: The FDS default color for water droplets is COLOR='SKY BLUE 5' or RGB=46,1
 <tr><td>AZURE 1</td><td><font color="#e0eeee"><b>AZURE 1</b></font></td><td>224</td><td>238</td><td>238</td></tr>
 <tr><td>AZURE 2</td><td><font color="#c1cdcd"><b>AZURE 2</b></font></td><td>193</td><td>205</td><td>205</td></tr>
 <tr><td>AZURE 3</td><td><font color="#838b8b"><b>AZURE 3</b></font></td><td>131</td><td>139</td><td>139</td></tr>
-<tr><td>BANANA</td><td><font color="#e3cf57"><b>BANANA</b></font></td><td>227</td><td>207</td><td>87</td></tr>
+<tr><td>BANANA</td><td><font color="#e3cf57"><b>BANANA</b></font></td><td>227</td><td>207</td><td>87</td>
+</tr>
 <tr><td>BEIGE</td><td><font color="#f5f5dc"><b>BEIGE</b></font></td><td>245</td><td>245</td><td>220</td></tr>
 <tr><td>BISQUE</td><td><font color="#ffe4c4"><b>BISQUE</b></font></td><td>255</td><td>228</td><td>196</td></tr>
 <tr><td>BISQUE 1</td><td><font color="#eed5b7"><b>BISQUE 1</b></font></td><td>238</td><td>213</td><td>183</td></tr>
@@ -31,7 +32,9 @@ Note: The FDS default color for water droplets is COLOR='SKY BLUE 5' or RGB=46,1
 <tr><td>BISQUE 3</td><td><font color="#8b7d6b"><b>BISQUE 3</b></font></td><td>139</td><td>125</td><td>107</td></tr>
 <tr><td>BLACK</td><td><font color="#000000"><b>BLACK</b></font></td><td>0</td><td>0</td><td>0</td></tr>
 <tr><td>BLANCHED ALMOND</td><td><font color="#ffebcd"><b>BLANCHED ALMOND</b></font></td><td>255</td><td>235</td><td>205</td></tr>
-<tr><td>BLUE</td><td><font color="#0000ff"><b>BLUE</b></font></td><td>0</td><td>0</td><td>255</td></tr>
+<tr><td>BLUE</td><td><font color="#0000ff"><b>BLUE</b></font></td><td>0</td><td>0</td><td>255</td>
+<td><img src="https://singlecolorimage.com/get/0000ff/30x30"</img></td>
+</tr>
 <tr><td>BLUE 2</td><td><font color="#0000ee"><b>BLUE 2</b></font></td><td>0</td><td>0</td><td>238</td></tr>
 <tr><td>BLUE 3</td><td><font color="#0000cd"><b>BLUE 3</b></font></td><td>0</td><td>0</td><td>205</td></tr>
 <tr><td>BLUE 4</td><td><font color="#00008b"><b>BLUE 4</b></font></td><td>0</td><td>0</td><td>139</td></tr>
