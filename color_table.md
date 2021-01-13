@@ -8,7 +8,7 @@ Note: The FDS default color for water droplets is COLOR='SKY BLUE 5' or RGB=46,1
 
 <table cellspacing=5>
 <tr><td><h3>Color name</h3></td><td><h3>Color sample</h3></td><td align="center"><h3>R</h3></td><td align="center"><h3>G</h3></td><td align="center"><h3>B</h3></td></tr>
-<tr><td>ALICE BLUE</td><td><font color="#f0f8ff"><b>ALICE BLUE</b></font></td><td>240</td><td>248</td><td>255</td></tr>
+<tr><td>ALICE BLUE</td><td><font color="#f0f8ff"><b>ALICE BLUE</b></font></td><td>240</td><td>248</td><td>255</td><td>https://singlecolorimage.com/get/f0f8ff/30x30</td></tr>
 <tr><td>ANTIQUE WHITE</td><td><font color="#faebd7"><b>ANTIQUE WHITE</b></font></td><td>250</td><td>235</td><td>215</td></tr>
 <tr><td>ANTIQUE WHITE 1</td><td><font color="#ffefdb"><b>ANTIQUE WHITE 1</b></font></td><td>255</td><td>239</td><td>219</td></tr>
 <tr><td>ANTIQUE WHITE 2</td><td><font color="#eedfcc"><b>ANTIQUE WHITE 2</b></font></td><td>238</td><td>223</td><td>204</td></tr>
