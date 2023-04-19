@@ -28,7 +28,7 @@
 * add option to override 3D smoke file cutoffs
 * output max 3D smoke/fire values found
 
-###Fixes
+### Fixes
 * fix menu version of 'q' keyboard shortcut
 * draw slice outlines and vertices using foreground color if solid shading is also drawn to improve visibility
 * fix problem with outlines showing up in slicefiles
