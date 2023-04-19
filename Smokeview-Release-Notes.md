@@ -1,7 +1,3 @@
-## Downloads
-* [Release](https://pages.nist.gov/fds-smv/downloads.html)
-* [Test](https://github.com/firemodels/test_bundles/releases/tag/SMOKEVIEW_TEST)
-
 ## [SMV-6.8.0-0-gd02fd6867-release Apr 17, 2023](https://github.com/firemodels/smv/releases/tag/SMV-6.8.0)
 
 ### Usability
@@ -38,4 +34,9 @@
 * fix to cfast vent display
 * use clipping planes stored with view points unless clipping planes are currently defined
 
-[Smokeview release notes (6.8.0 and earlier)](https://pages.nist.gov/fds-smv/smv_readme.html)
+## [Smokeview release notes (6.8.0 and earlier)](https://pages.nist.gov/fds-smv/smv_readme.html)
+
+## Downloads
+* [Release](https://pages.nist.gov/fds-smv/downloads.html)
+* [Test](https://github.com/firemodels/test_bundles/releases/tag/SMOKEVIEW_TEST)
+
