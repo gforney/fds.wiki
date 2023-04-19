@@ -34,7 +34,7 @@
 * fix to cfast vent display
 * use clipping planes stored with view points unless clipping planes are currently defined
 
-## Release notes version 6.8.0 and earlier](https://pages.nist.gov/fds-smv/smv_readme.html)
+## [Release notes version 6.8.0 and earlier](https://pages.nist.gov/fds-smv/smv_readme.html)
 
 ## Downloads
 * [Release](https://pages.nist.gov/fds-smv/downloads.html)
