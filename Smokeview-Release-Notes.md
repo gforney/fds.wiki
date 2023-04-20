@@ -609,5 +609,5 @@ correction to update light routine
 * turn on option to display horizontal colorbar
 
 
-## [Release notes version 6.7.21 and earlier](https://pages.nist.gov/fds-smv/smv_readme.html)
+## [Release notes version 6.6.5 and earlier](https://pages.nist.gov/fds-smv/smv_readme.html)
 
