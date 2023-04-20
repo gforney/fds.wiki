@@ -88,7 +88,7 @@
 * make vector slice file unloading more efficient
 * draw blockages if boundary files are not drawn due to time bounds parameters
 * fix to terrain 3D surface drawing when there are multiple horizontal rows of meshes
-* fix to PLOT3D display when using non-default variables <em>i.e.</em> not using U-VEL, V-VEL W-VEL <em>etc.</em>
+* fix to PLOT3D display when using non-default variables *i.e.* not using U-VEL, V-VEL W-VEL *etc.*
 [Smokeview issue 1231](https://github.com/firemodels/smv/issues/1231)
 * fix problem with restoring split colorbar state from ini file settings -
 [Smokeview issue 1229](https://github.com/firemodels/smv/issues/1229)
@@ -410,7 +410,7 @@ This results in faster start times
 
 ### Fixes
 
-* fixes to evac <em>particle</em> loading - 
+* fixes to evac *particle* loading - 
 [FDS issue 7513](https://github.com/firemodels/fds/issues/7513)
 
 
