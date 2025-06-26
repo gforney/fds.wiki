@@ -19,10 +19,15 @@ username is your name (gforney in my case) in the following notes
 
 * Select Project>Properties menu item
 * Select Fortran>Preprocessor tab and set Preprocess Source File to Yes .  Then select Apply
+* Select Fortran>General tab and set `Additional Include Directories` to the oneAPI mpi include file locations which on my computer is
+```
+C:\Program Files (x86)\Intel\oneAPI\mpi\latest\include\mpi
+```
 * Select Linker>General tab and set Additional Library Directories to the oneAPI mpi library location which on my computer (and probably your) is 
 ```
 C:\Program Files (x86)\Intel\oneAPI\mpi\latest\lib
 ```
+* Select Linker>Input tab and set Additional Dependencies to `impi.lib
 
 
 
