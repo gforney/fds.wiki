@@ -1,2 +1,2 @@
-* Download and install [Visual Studio]()
+* Download and install [Visual Studio](https://visualstudio.microsoft.com/vs/express/)
 * Download and install the Base and [HPC oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#gs.mtkevl tool kits)
