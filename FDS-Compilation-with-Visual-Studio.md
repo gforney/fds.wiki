@@ -27,7 +27,7 @@ C:\Program Files (x86)\Intel\oneAPI\mpi\latest\include\mpi
 ```
 C:\Program Files (x86)\Intel\oneAPI\mpi\latest\lib
 ```
-* Select Linker>Input tab and set Additional Dependencies to `impi.lib
+* Select Linker>Input tab and set Additional Dependencies to `impi.lib`
 
 
 
