@@ -15,7 +15,6 @@ username is your name (gforney in my case) in the following notes
 * Name project fds in location C:\users\username\fds_build 
 * Click on Place solution and project in the same directory checkbox
 * Click Create
-* Select Project>Add Existing Item menu item and select fds source files at fds\Source
 
 ## Configuring the FDS project
 
@@ -32,5 +31,13 @@ C:\Program Files (x86)\Intel\oneAPI\mpi\latest\lib\mpi\debug
 * Select Linker>Input tab and set Additional Dependencies to `impi.lib`
 * Select Linker>System tab and set SubSystem to Console (/SUBSYSTEM:CONSOLE)
 
+## Building FDS
+* Select the Build>Build fds menu item
 
-
+## Running FDS
+* Select the Configuration Properties>Debugging tab
+* Set Working Directory to the directory containing your input file
+* Set Command Arguments to the name of the input file
+* Select Debug>Start Debugging menu item.
+Your case should start running now
+* Select Project>Add Existing Item menu item and select fds source files at fds\Source
