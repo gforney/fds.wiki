@@ -1,3 +1,5 @@
+These are notes for settting up a Visual Studio project on a Windows computer to build fds.  This is a work in progress - not complete ie not working yet.
+
 ## Preliminaries
 
 username is your name (gforney in my case) in the following notes
