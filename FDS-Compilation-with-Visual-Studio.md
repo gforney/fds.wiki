@@ -25,7 +25,7 @@ C:\Program Files (x86)\Intel\oneAPI\mpi\latest\include\mpi
 ```
 * Select Linker>General tab and set Additional Library Directories to the oneAPI mpi library location which on my computer (and probably your) is 
 ```
-C:\Program Files (x86)\Intel\oneAPI\mpi\latest\lib
+C:\Program Files (x86)\Intel\oneAPI\mpi\latest\lib\mpi\debug
 ```
 * Select Linker>Input tab and set Additional Dependencies to `impi.lib`
 
